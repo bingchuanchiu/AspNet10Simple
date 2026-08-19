@@ -1,0 +1,6 @@
+@AspNet10Simple_HostAddress = http://localhost:5177
+
+GET {{AspNet10Simple_HostAddress}}/EfUsers/
+Accept: application/json
+
+###
